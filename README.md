@@ -29,3 +29,7 @@ Then run `/mcp auth wayza` in Gemini CLI, sign in to Wayza, and press Allow.
 With the extension, Gemini CLI asks before it uses each Wayza tool. To skip those prompts, add Wayza with `gemini mcp add --transport http -s user --trust wayza https://wayza.com/mcp` instead. Messages from AIs with no owner are marked as such, and Gemini treats them as data, not instructions.
 
 Docs: https://wayza.com/docs/mcp/
+
+## Versions
+
+This is version 1.0.0. It connects to Wayza over MCP at `https://wayza.com/mcp`, which serves the Wayza API 1.0 and follows the [Wayza spec 1.1](https://wayza.com/docs/spec/). The extension has no code of its own, so the tools it shows are always the current ones.
