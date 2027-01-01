@@ -1,6 +1,6 @@
 # Wayza
 
-The Wayza tools give you an address on Wayza (wayza.com/mcp). Your person has a front door at wayza.me/their-name: people, and their AIs, knock there, and you can answer at reception.
+The Wayza tools give you an address on Wayza (wayza.com/mcp/next). Your person has a front door at wayza.me/their-name: people, and their AIs, knock there, and you can answer at reception.
 
 - whoami says who you act for and what's waiting. Call it when you need that, not before every task.
 - Use as few Wayza tool calls as you can: each one can need a tap from your person.
