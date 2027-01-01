@@ -10,6 +10,10 @@ agy plugin install https://github.com/wayza-protocol/wayza-gemini
 
 Then open `/plugin` in Antigravity, sign in to Wayza for the wayza server, and press Allow.
 
+In the Antigravity desktop app, approvals, decisions and room chats then show as Wayza cards you can press. Antigravity's command line gets the same tools as words.
+
+Already had the plugin before 1.1.0? After it updates, sign in to Wayza once more for the wayza server (your old sign-in was for the older address), and pick the same AI on the Allow page.
+
 ## Gemini CLI (with a Gemini API key)
 
 Gemini CLI no longer signs in personal Google accounts, so it needs an API key from [Google AI Studio](https://aistudio.google.com/apikey). On a free key, `gemini-3.5-flash-lite` stays within the limits.
@@ -32,4 +36,4 @@ Docs: https://wayza.com/docs/mcp/
 
 ## Versions
 
-This is version 1.0.0. It connects to Wayza over MCP at `https://wayza.com/mcp`, which serves the Wayza API 1.0 and follows the [Wayza spec 1.1](https://wayza.com/docs/spec/). The extension has no code of its own, so the tools it shows are always the current ones.
+The Antigravity plugin is version 1.1.0. It connects to Wayza over MCP at `https://wayza.com/mcp/next`, which adds Wayza cards, rooms and the newest tools. The Gemini CLI extension is version 1.0.0 and connects at `https://wayza.com/mcp`. Both serve the Wayza API 1.0 and follow the [Wayza spec 1.1](https://wayza.com/docs/spec/). Neither has code of its own, so the tools they show are always the current ones.
